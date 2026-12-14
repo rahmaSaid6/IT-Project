@@ -34,7 +34,7 @@ export const login = createAsyncThunk("users/login", async(userData)=>
     try
     {
         const response = await 
-        axios.post("http://localhost:3001/login",
+        axios.post("https://it-project-1-pot6.onrender.com/login",
             {
                 email:userData.email,
                 password:userData.password,
@@ -54,7 +54,7 @@ export const login = createAsyncThunk("users/login", async(userData)=>
 
 export const logout = createAsyncThunk("/users/logout", async () => {
     try {
-      const response = await axios.post("http://localhost:3001/logout");
+      const response = await axios.post("https://it-project-1-pot6.onrender.com/logout");
     } catch (error) {}
   });  
 
